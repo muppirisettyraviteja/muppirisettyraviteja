@@ -7,7 +7,7 @@ I'm a Computer Science graduate interested in turning data into useful insights 
 - 🔭 Building and improving data analytics and machine learning projects.
 - 🌱 Learning more about machine learning, statistics, and practical data science workflows.
 - 💡 Interested in Data Analyst, Data Science / ML Intern, and Python Developer opportunities.
-- 🌐 Portfolio: [ravi-summit-showcase.vercel.app](https://ravi-summit-showcase.vercel.app)
+- 🌐 Portfolio: [ravi-summit-showcase.vercel.app]([https://ravi-summit-showcase.vercel.app](https://ravi-portfolio-cyberedition.vercel.app/))
 - 💼 LinkedIn: [linkedin.com/in/ravitejamuppirisetty](https://www.linkedin.com/in/ravitejamuppirisetty/)
 
 ---
